@@ -1,0 +1,34 @@
+.ticket-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.ticket-card {
+  background: #2c2c2c;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-5px);
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.Open {
+  background: blue;
+}
+
+.In\ Progress {
+  background: orange;
+}
+
+.Closed {
+  background: green;
+}

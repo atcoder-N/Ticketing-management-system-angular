@@ -1,0 +1,20 @@
+.form-card {
+  background: #2c2c2c;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.form-card button {
+  width: 100%;
+  padding: 10px;
+  background: #3f51b5;
+  color: white;
+}

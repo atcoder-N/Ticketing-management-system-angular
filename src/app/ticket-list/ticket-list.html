@@ -1,0 +1,25 @@
+<div class="ticket-container">
+
+  <div class="ticket-card" *ngFor="let t of tickets$ | async">
+
+    <h3>{{ t.title }}</h3>
+
+    <span class="status" [ngClass]="t.status">
+      {{ t.status }}
+    </span>
+
+    <div class="actions">
+
+      <select (change)="update(t.id, $any($event.target).value)">
+        <option>Open</option>
+        <option>In Progress</option>
+        <option>Closed</option>
+      </select>
+
+      <button (click)="delete(t.id)">Delete</button>
+
+    </div>
+
+  </div>
+
+</div>
